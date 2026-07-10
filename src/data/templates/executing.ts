@@ -8,8 +8,8 @@ export const executingTemplates: PMITemplate[] = [
     phase: 'Executing',
     description: 'Documents structural, process, system, and regulatory readiness checklists, establishing formal Go/No-Go criteria for ODC deployment launch.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
-      'Review Committee': 'LivaNova Steering Board',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
+      'Review Committee': 'BRAND NAME Steering Board',
       'Audit Certification': 'ISO 13485 Readiness',
       'Version': '1.0'
     },
@@ -46,7 +46,7 @@ export const executingTemplates: PMITemplate[] = [
     phase: 'Executing',
     description: 'Details system-specific training modules, presenter schedules, competency assessments, and formal sign-offs to ensure seamless workload transition.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Lead Presenter': 'Thomas Wright, Onshore QA Lead',
       'Target Teams': 'Wave 1 & Wave 2 Engineers',
       'Version': '1.0'
@@ -83,7 +83,7 @@ export const executingTemplates: PMITemplate[] = [
     phase: 'Executing',
     description: 'The tactical action schedule detailing cutover execution steps, network re-routing schedules, rollback procedures, and hypercare support war-room setups.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Maintenance Window': '2027-02-13 00:00 - 2027-02-14 06:00 EST',
       'Rollback SLA Limit': '2 Hours',
       'Version': '1.1'

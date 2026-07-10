@@ -6,9 +6,9 @@ export const planningTemplates: PMITemplate[] = [
     code: 'PMI-PMP-03',
     title: 'Project Management Plan (Master)',
     phase: 'Planning',
-    description: 'The master integrated document defining how the LivaNova ODC project is executed, monitored, controlled, and closed. Integrates all 15 subsidiary plans.',
+    description: 'The master integrated document defining how the BRAND NAME ODC project is executed, monitored, controlled, and closed. Integrates all 15 subsidiary plans.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Project Director': 'Marcus Vance, PMP',
       'PMO Quality Gate': 'Approved & Baselined',
       'Approved By': 'Steering Committee',
@@ -20,7 +20,7 @@ export const planningTemplates: PMITemplate[] = [
         title: '1. Integrated Execution Strategy',
         guidance: 'Outline the execution strategy, integrating scope, schedule, and cost controls with the regulatory frameworks.',
         type: 'text',
-        content: 'Integrated Strategy:\nThis Project Management Plan serves as the master guide for establishing the LivaNova Offshore Delivery Center in Chennai, India. The project executes over 5 distinct phases: Initiation, Planning, Construction & Hiring, Operational Readiness, and Service Transition.\n\nExecution Approach:\nA hybrid governance framework will be applied. The physical infrastructure setup, regulatory certifications (ISO 13485), and security audit milestones follow a predictive stage-gated schedule. Conversely, the transition of engineering workloads and software sprints uses a highly agile framework governed by 2-week transition sprints.'
+        content: 'Integrated Strategy:\nThis Project Management Plan serves as the master guide for establishing the BRAND NAME Offshore Delivery Center in Chennai, India. The project executes over 5 distinct phases: Initiation, Planning, Construction & Hiring, Operational Readiness, and Service Transition.\n\nExecution Approach:\nA hybrid governance framework will be applied. The physical infrastructure setup, regulatory certifications (ISO 13485), and security audit milestones follow a predictive stage-gated schedule. Conversely, the transition of engineering workloads and software sprints uses a highly agile framework governed by 2-week transition sprints.'
       },
       {
         id: 'pmp-subsidiaries',
@@ -49,7 +49,7 @@ export const planningTemplates: PMITemplate[] = [
     phase: 'Planning',
     description: 'Defines the communication requirements, channels, frequencies, and escalation paths for all ODC stakeholders.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Prepared By': 'Marcus Vance, PMP',
       'Distribution': 'All Project Stakeholders',
       'Version': '1.0'
@@ -86,7 +86,7 @@ export const planningTemplates: PMITemplate[] = [
     phase: 'Planning',
     description: 'Establishes the approved Scope Statement and Work Breakdown Structure (WBS) with WBS Dictionary to manage ODC deliverables.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'PMO Quality Gate': 'Baselined',
       'WBS Nodes': '42 Work Packages',
       'Version': '1.0'
@@ -124,7 +124,7 @@ export const planningTemplates: PMITemplate[] = [
     phase: 'Planning',
     description: 'Details the approved master timeline, phase dependencies, critical path, and milestone schedule for the ODC setup.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Baseline Setup': 'Approved in PMO MS-Project',
       'Critical Path Nodes': '7 Primary Tasks',
       'Version': '1.0'
@@ -162,7 +162,7 @@ export const planningTemplates: PMITemplate[] = [
     phase: 'Planning',
     description: 'Establishes the approved time-phased budget (S-curve), cost breakdown structure (CBS), funding sources, and PMO contingency reserve levels.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Approved Capital': '$2,450,000 USD',
       'Management Reserve': '$150,000 (Sponsor Held)',
       'Contingency Reserve': '$200,000 (PM Held)',
@@ -201,9 +201,9 @@ export const planningTemplates: PMITemplate[] = [
     code: 'PMI-RMP-07',
     title: 'Resource Management Plan',
     phase: 'Planning',
-    description: 'Defines the resource strategy, organizational chart, staffing plan, roles & responsibilities, and release plan for the LivaNova ODC.',
+    description: 'Defines the resource strategy, organizational chart, staffing plan, roles & responsibilities, and release plan for the BRAND NAME ODC.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Total Planned FTEs': '45 Resources',
       'Key Recruitment Partner': 'Chennai TechRecruit Ltd',
       'Version': '1.0'
@@ -230,7 +230,7 @@ export const planningTemplates: PMITemplate[] = [
         title: '2. Staffing Plan & Ramp-up Schedule',
         guidance: 'Outline the staffing strategy, training plan, and resource calendar for hiring and onboarding waves.',
         type: 'text',
-        content: 'Staffing Strategy:\nWe utilize a local BOT partner to expedite recruitment. Background verifications are completed within 14 days of offer acceptance.\n\nRecruitment Waves:\n- Wave 1 (Month 3-5): 1 Chennai Operations Site Lead, 2 Team Leads, 3 Senior Developers, 4 QA Automation Engineers, 5 Clinical Data Analysts (Total 15 FTEs).\n- Wave 2 (Month 7-9): 15 Developers, 10 QA Analysts, 5 Support Operations Technicians (Total 30 FTEs).\n\nRelease Plan:\nManaged partner resources will be rolled off systematically as permanent LivaNova India employee contracts are executed during the BOT Transfer phase in Month 18.'
+        content: 'Staffing Strategy:\nWe utilize a local BOT partner to expedite recruitment. Background verifications are completed within 14 days of offer acceptance.\n\nRecruitment Waves:\n- Wave 1 (Month 3-5): 1 Chennai Operations Site Lead, 2 Team Leads, 3 Senior Developers, 4 QA Automation Engineers, 5 Clinical Data Analysts (Total 15 FTEs).\n- Wave 2 (Month 7-9): 15 Developers, 10 QA Analysts, 5 Support Operations Technicians (Total 30 FTEs).\n\nRelease Plan:\nManaged partner resources will be rolled off systematically as permanent BRAND NAME India employee contracts are executed during the BOT Transfer phase in Month 18.'
       }
     ]
   },
@@ -241,7 +241,7 @@ export const planningTemplates: PMITemplate[] = [
     phase: 'Planning',
     description: 'Establishes the risk management methodology, risk categories (RBS), probability/impact scoring matrices, and PMO risk governance protocols.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Risk Board Cycle': 'Bi-weekly Meetings',
       'Baseline Score Limit': '12 (High Priority)',
       'Version': '1.0'
@@ -279,7 +279,7 @@ export const planningTemplates: PMITemplate[] = [
     phase: 'Planning',
     description: 'Establishes the quality objectives, standards, QA processes, QC controls, and testing strategy required for medical device compliance (ISO 13485).',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Quality Standard': 'ISO 13485:2016 Medical Devices',
       'Primary QA Owner': 'Laura Bennett, Compliance VP',
       'Version': '1.0'
@@ -305,7 +305,7 @@ export const planningTemplates: PMITemplate[] = [
         title: '2. Quality Assurance & Quality Control Procedures',
         guidance: 'Explain the difference between QA (process checks) and QC (product checks) for the ODC transition.',
         type: 'text',
-        content: 'Quality Assurance (QA - Process Focused):\n- Bi-weekly process compliance audits conducted by Global Compliance Lead.\n- Standardizing software development sprint procedures using LivaNova\'s approved Agile Guide.\n- Peer-reviews mandated for 100% of system deployment configurations.\n\nQuality Control (QC - Product Focused):\n- Mandatory mock regulatory audit conducted 30 days prior to formal Go-Live.\n- User Acceptance Testing (UAT) executed with live patient shadow data by onshore QA analysts.'
+        content: 'Quality Assurance (QA - Process Focused):\n- Bi-weekly process compliance audits conducted by Global Compliance Lead.\n- Standardizing software development sprint procedures using BRAND NAME\'s approved Agile Guide.\n- Peer-reviews mandated for 100% of system deployment configurations.\n\nQuality Control (QC - Product Focused):\n- Mandatory mock regulatory audit conducted 30 days prior to formal Go-Live.\n- User Acceptance Testing (UAT) executed with live patient shadow data by onshore QA analysts.'
       }
     ]
   },
@@ -316,7 +316,7 @@ export const planningTemplates: PMITemplate[] = [
     phase: 'Planning',
     description: 'Defines the procurement strategy, vendor selection criteria, contract types, and vendor performance monitoring for the ODC project.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Strategic Partner': 'Chennai BOT Advisory Services',
       'Authorized Contracting Officer': 'Sarah Jenkins, CIO',
       'Version': '1.0'
@@ -353,8 +353,8 @@ export const planningTemplates: PMITemplate[] = [
     phase: 'Planning',
     description: 'Establishes the formal change control workflow, CCB membership, and approval thresholds for modifying any baselines.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
-      'Governing CCB Body': 'LivaNova PMO Change Control Board',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
+      'Governing CCB Body': 'BRAND NAME PMO Change Control Board',
       'Average Decision SLA': '5 Business Days',
       'Version': '1.0'
     },
@@ -389,8 +389,8 @@ export const planningTemplates: PMITemplate[] = [
     phase: 'Planning',
     description: 'Defines the configuration items, version control repositories, and configuration audit workflows for the ODC secure systems.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
-      'Primary Repository': 'LivaNova Secure Enterprise GitHub',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
+      'Primary Repository': 'BRAND NAME Secure Enterprise GitHub',
       'Audit Frequency': 'Prior to major software releases',
       'Version': '1.0'
     },
@@ -426,7 +426,7 @@ export const planningTemplates: PMITemplate[] = [
     phase: 'Planning',
     description: 'Establishes the process for identifying, logging, prioritizing, and resolving active project blockers.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Tool Used': 'Jira Service Management',
       'Audit Cycle': 'Weekly Operational Review',
       'Version': '1.0'
@@ -456,7 +456,7 @@ export const planningTemplates: PMITemplate[] = [
     phase: 'Planning',
     description: 'Defines the PMO governance framework, steering committee membership, stage gate reviews, and reporting rhythms.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Governance Code': 'PMBOK-7-GOV',
       'Board Chair': 'Sarah Jenkins, CIO',
       'Version': '1.0'
@@ -491,9 +491,9 @@ export const planningTemplates: PMITemplate[] = [
     code: 'PMI-BMP-20',
     title: 'Benefits Management Plan',
     phase: 'Planning',
-    description: 'Outlines expected operational and financial benefits of the LivaNova ODC, assigning owners and defining tracking metrics.',
+    description: 'Outlines expected operational and financial benefits of the BRAND NAME ODC, assigning owners and defining tracking metrics.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Target Cumulative Savings': '$2.03M (3 Years)',
       'Benefits Sponsor': 'David Vance, VP Finance',
       'Version': '1.0'
@@ -523,7 +523,7 @@ export const planningTemplates: PMITemplate[] = [
     phase: 'Planning',
     description: 'Defines the operational transition phases, workload transfer, hypercare support, and final GCC transfer criteria.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Transition Period': '90 Days (Phase-phased)',
       'Hypercare Support Duration': '30 Days Post Go-Live',
       'Version': '1.0'

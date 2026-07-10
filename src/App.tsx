@@ -7,6 +7,7 @@ import {
 import DashboardOverview from './components/DashboardOverview';
 import StyleGuide from './components/StyleGuide';
 import DocumentViewer from './components/DocumentViewer';
+import ReviewPanelDocs from './components/ReviewPanelDocs';
 import { 
   LayoutDashboard, 
   Palette, 
@@ -20,13 +21,14 @@ import {
   FolderDot,
   Flame,
   Shuffle,
-  GitBranch
+  GitBranch,
+  ShieldCheck
 } from 'lucide-react';
 
 export default function App() {
   const [templates, setTemplates] = useState<PMITemplate[]>(PMI_TEMPLATES);
   const [selectedTemplateId, setSelectedTemplateId] = useState<string | null>(null);
-  const [currentTab, setCurrentTab] = useState<'dashboard' | 'style-guide' | 'documents'>('dashboard');
+  const [currentTab, setCurrentTab] = useState<'dashboard' | 'style-guide' | 'documents' | 'review-panel'>('dashboard');
   const [searchQuery, setSearchQuery] = useState('');
   const [methodologyTab, setMethodologyTab] = useState<'Predictive' | 'Agile' | 'Hybrid'>('Predictive');
 
@@ -149,6 +151,25 @@ export default function App() {
                 ? 'bg-white/20 text-white'
                 : 'bg-slate-100 text-slate-500'
             }`}>Ref</div>
+          </button>
+
+          <button
+            onClick={() => { setCurrentTab('review-panel'); setSelectedTemplateId(null); }}
+            className={`w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition cursor-pointer ${
+              currentTab === 'review-panel' && !selectedTemplateId
+                ? 'bg-pmi-navy text-white shadow-sm'
+                : 'hover:bg-slate-100 text-slate-600 hover:text-slate-900'
+            }`}
+          >
+            <div className="flex items-center gap-2.5">
+              <ShieldCheck size={16} />
+              <span>Expert Review Panel & Docs</span>
+            </div>
+            <div className={`text-[9px] px-1.5 py-0.5 rounded font-mono font-bold uppercase ${
+              currentTab === 'review-panel' && !selectedTemplateId
+                ? 'bg-white/20 text-white'
+                : 'bg-amber-100 text-amber-700'
+            }`}>Audit</div>
           </button>
         </div>
 
@@ -300,20 +321,25 @@ export default function App() {
         </div>
 
         {/* Sidebar Footer Profiles */}
-        <div className="p-4 border-t border-slate-200/80 bg-slate-50 flex items-center justify-between text-[11px]">
-          <div className="flex items-center gap-2 min-w-0">
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-            </span>
-            <div className="min-w-0">
-              <span className="block font-semibold text-slate-800 truncate">PMO Expert</span>
-              <span className="block text-slate-500 text-[9px] font-mono">Governance Auditor</span>
+        <div className="p-4 border-t border-slate-200/80 bg-slate-50 flex flex-col gap-2 text-[11px]">
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-2 min-w-0">
+              <span className="relative flex h-2 w-2">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+              </span>
+              <div className="min-w-0">
+                <span className="block font-semibold text-slate-800 truncate">Balaji Duddukuri, PMP®</span>
+                <span className="block text-slate-500 text-[9px] font-mono">Executive Director</span>
+              </div>
             </div>
+            <span className="font-mono text-[9px] text-pmi-navy bg-pmi-navy/10 px-1.5 py-0.5 rounded border border-pmi-navy/20 font-bold shrink-0">
+              2026 Ready
+            </span>
           </div>
-          <span className="font-mono text-[9px] text-pmi-navy bg-pmi-navy/10 px-1.5 py-0.5 rounded border border-pmi-navy/20">
-            PMBOK 7
-          </span>
+          <div className="text-[9px] text-slate-400 border-t border-slate-200/50 pt-2 text-center">
+            PMBOK 7 & PMBOK 8-era Compliant
+          </div>
         </div>
       </aside>
 
@@ -331,7 +357,9 @@ export default function App() {
                 ? `${activeTemplate?.code}: ${activeTemplate?.title}` 
                 : currentTab === 'dashboard' 
                   ? 'Executive PMO Overview' 
-                  : 'PMI Style & Brand Guidelines'
+                  : currentTab === 'style-guide'
+                    ? 'PMI Style & Brand Guidelines'
+                    : 'Expert Panel Review & Documentation'
               }
             </span>
           </div>
@@ -367,8 +395,12 @@ export default function App() {
                   templates={templates}
                   onSelectTemplateById={handleSelectTemplate}
                 />
-              ) : (
+              ) : currentTab === 'style-guide' ? (
                 <StyleGuide 
+                  onSelectTemplateById={handleSelectTemplate}
+                />
+              ) : (
+                <ReviewPanelDocs
                   onSelectTemplateById={handleSelectTemplate}
                 />
               )}

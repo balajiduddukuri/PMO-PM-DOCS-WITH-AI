@@ -6,9 +6,9 @@ export const agileTemplates: PMITemplate[] = [
     code: 'PMI-AG-01',
     title: 'Sprint Planning & Backlog',
     phase: 'Planning',
-    description: 'Agile ceremony file to define Sprint goals, select Product Backlog Items, map out tasks, estimate effort in Story Points, and assign tasks for LivaNova engineering teams.',
+    description: 'Agile ceremony file to define Sprint goals, select Product Backlog Items, map out tasks, estimate effort in Story Points, and assign tasks for BRAND NAME engineering teams.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Active Sprint': 'Sprint 4 (KT Transition)',
       'Scrum Master': 'Ravi Shankar, site Lead',
       'Velocity Target': '48 Story Points',
@@ -50,7 +50,7 @@ export const agileTemplates: PMITemplate[] = [
     phase: 'Monitoring & Controlling',
     description: 'Active logging tool tracking daily stand-up blockers, sprint progress, and actual story point burndown against the ideal sprint trajectory.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Sprint ID': 'Sprint 4',
       'Scrum Master': 'Ravi Shankar',
       'Total Scope': '48 Story Points',
@@ -99,7 +99,7 @@ export const agileTemplates: PMITemplate[] = [
     phase: 'Closing',
     description: 'Agile continuous improvement artifact documenting what went well, what can be improved, appreciation, and actionable improvement items with defined owners.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Completed Sprint': 'Sprint 3 (Setup & VLAN Configuration)',
       'Facilitator': 'Ravi Shankar',
       'Meeting Date': '2026-07-01',

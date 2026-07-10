@@ -82,8 +82,8 @@ app.post("/api/ai/document-assist", async (req, res) => {
         required: ["metadata", "sections"]
       };
 
-      const systemInstruction = "You are an expert PMO Director. Generate comprehensive, realistic dummy project data for the PMBOK template.";
-      const prompt = `Generate comprehensive, realistic dummy project data for the PMI PMO Template: "${template.title}" (Code: ${template.code}).
+      const systemInstruction = "You are an expert PMO Director. Generate comprehensive, realistic project data for the PMBOK templates, aligned with PMBOK 7 foundations and PMBOK 8-era practices (2026).";
+      const prompt = `Generate comprehensive, realistic project data for the PMI PMO Template: "${template.title}" (Code: ${template.code}). Ensure consistency with PMBOK 7 foundations and PMBOK 8-era practices (2026).
 
 Current Document Structure:
 ${JSON.stringify(template, null, 2)}
@@ -145,8 +145,8 @@ Return the results matching the requested JSON schema.`;
         required: ["overallFeedback", "sections"]
       };
 
-      const systemInstruction = "You are a Senior PMBOK 7th Edition Consultant. Analyze project documents and suggest improvements.";
-      const prompt = `Analyze the following project management template and suggest content improvements to make it look highly professional, thorough, and robust.
+      const systemInstruction = "You are a Senior PMBOK Consultant. Analyze project documents and suggest improvements aligned with PMBOK 7 foundations and PMBOK 8-era practices (2026).";
+      const prompt = `Analyze the following project management template and suggest content improvements to make it look highly professional, thorough, and robust, aligned with PMBOK 7 foundations and PMBOK 8-era practices (2026).
 
 Template: "${template.title}" (Code: ${template.code})
 Current Data:
@@ -209,8 +209,8 @@ Return the results matching the requested JSON schema.`;
         required: ["overallScore", "pmbokSummary", "findings"]
       };
 
-      const systemInstruction = "You are an official PMI Audit Assessor specializing in PMBOK 7th Edition principles.";
-      const prompt = `Review the following document and perform a comprehensive alignment audit against PMBOK 7th Edition Principles.
+      const systemInstruction = "You are an official PMI Audit Assessor specializing in PMBOK 7 foundations and PMBOK 8-era practices (2026).";
+      const prompt = `Review the following document and perform a comprehensive alignment audit against PMBOK 7 foundations and PMBOK 8-era practices (2026).
 
 Template: "${template.title}" (Code: ${template.code})
 Current Data:

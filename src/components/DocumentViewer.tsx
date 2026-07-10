@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { PMITemplate, TableData } from '../data/templates';
 import { exportTemplateToDoc } from '../utils/docExport';
+import { exportTemplateToPdf } from '../utils/pdfExport';
 import { 
   Download, 
   RotateCcw, 
@@ -275,10 +276,19 @@ export default function DocumentViewer({ template, onUpdateTemplate, onResetTemp
             </button>
             <button
               onClick={() => exportTemplateToDoc(template)}
-              className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-4 py-2 bg-pmi-navy hover:bg-pmi-navy/90 text-white rounded-lg text-xs font-bold tracking-wide transition shadow-sm cursor-pointer"
+              title="Export as highly-compatible MS Word document"
+              className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-3.5 py-2 border border-pmi-navy text-pmi-navy hover:bg-pmi-navy/5 rounded-lg text-xs font-bold tracking-wide transition cursor-pointer"
             >
               <Download size={14} />
-              Download Word DOC
+              Word DOC
+            </button>
+            <button
+              onClick={() => exportTemplateToPdf(template)}
+              title="Download beautifully styled PDF matching PMI brand specifications"
+              className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-3.5 py-2 bg-pmi-navy hover:bg-pmi-navy/90 text-white rounded-lg text-xs font-bold tracking-wide transition shadow-sm cursor-pointer"
+            >
+              <FileText size={14} />
+              Export PDF
             </button>
           </div>
         </div>

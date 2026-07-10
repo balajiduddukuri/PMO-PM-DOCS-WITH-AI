@@ -8,7 +8,7 @@ export const preInitiationTemplates: PMITemplate[] = [
     phase: 'Pre-Initiation',
     description: 'High-level project pre-initiation handbook and feasibility outline defining purpose, stakeholders, business case, and key steps prior to formal charter approval.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Prepared By': 'PMO Advisory Team',
       'Phase Status': 'Pre-Initiation Clearance',
       'Version': '1.0'
@@ -34,7 +34,7 @@ export const preInitiationTemplates: PMITemplate[] = [
         guidance: 'Evaluate critical feasibility dimensions to establish high-level viability.',
         type: 'table',
         tableData: {
-          headers: ['Feasibility Dimension', 'Critical Questions to Answer', 'LivaNova ODC Assessment Status', 'Identified Owner'],
+          headers: ['Feasibility Dimension', 'Critical Questions to Answer', 'BRAND NAME ODC Assessment Status', 'Identified Owner'],
           rows: [
             ['Technical Feasibility', 'Can the IT network sustain <150ms round-trip latency?', 'Under Assessment (Test pilots pending)', 'Elena Rostova'],
             ['Financial Feasibility', 'Is the Year 1 CapEx within the $1.25M hard ceiling?', 'Favorable (Estimated at $650,000)', 'David Vance'],

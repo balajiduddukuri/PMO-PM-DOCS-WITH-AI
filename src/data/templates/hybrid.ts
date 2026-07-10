@@ -8,7 +8,7 @@ export const hybridTemplates: PMITemplate[] = [
     phase: 'Planning',
     description: 'A master roadmap linking long-term Predictive Stage-Gates (such as lease execution and compliance audits) with Agile Sprint schedules and Story Point allocations.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Release Coordinator': 'Marcus Vance, PMP',
       'Hybrid Method': 'Water-Scrum-Fall',
       'Total Sprints': '12 Sprints mapped',
@@ -21,7 +21,7 @@ export const hybridTemplates: PMITemplate[] = [
         title: '1. Hybrid Execution Strategy',
         guidance: 'Describe how the predictive stages of physical setup and governance synchronize with agile development sprints.',
         type: 'text',
-        content: "Hybrid Roadmapping Strategy:\nThe LivaNova ODC project uses a structured hybrid framework to balance physical, regulatory, and technical tracks. \n\n1. Physical & Regulatory Tracks (Predictive / Stage-Gate): Facilities construction, secure room badge lock integration, HIPAA data network firewalls, and ISO 13485 regulatory certifications follow a traditional, predictive path with zero-slack milestone dependencies.\n\n2. Engineering Transition & Validation Tracks (Agile / Scrum): Knowledge transfers, codebase shadow-testing, and automated pipeline configuration run in 2-week active Scrum sprints. Sprints are scheduled to consume the hardware and regulatory environments immediately as they are delivered in the predictive track."
+        content: "Hybrid Roadmapping Strategy:\nThe BRAND NAME ODC project uses a structured hybrid framework to balance physical, regulatory, and technical tracks. \n\n1. Physical & Regulatory Tracks (Predictive / Stage-Gate): Facilities construction, secure room badge lock integration, HIPAA data network firewalls, and ISO 13485 regulatory certifications follow a traditional, predictive path with zero-slack milestone dependencies.\n\n2. Engineering Transition & Validation Tracks (Agile / Scrum): Knowledge transfers, codebase shadow-testing, and automated pipeline configuration run in 2-week active Scrum sprints. Sprints are scheduled to consume the hardware and regulatory environments immediately as they are delivered in the predictive track."
       },
       {
         id: 'hy-road-map',
@@ -50,7 +50,7 @@ export const hybridTemplates: PMITemplate[] = [
     phase: 'Monitoring & Controlling',
     description: 'An advanced tracking file merging agile team velocity data (story point burn) with corporate Earned Value Management (EVM) monetary metrics.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Reporting Period': 'Q4 2026 Progress',
       'Finance Lead': 'Marcus Vance, PMP',
       'Planned Budget (PV)': '$1,200,000 USD',

@@ -6,9 +6,9 @@ export const initiatingTemplates: PMITemplate[] = [
     code: 'PMI-BC-01',
     title: 'Business Case',
     phase: 'Initiating',
-    description: 'Detailed analysis of business need, strategic alignment, feasibility, and financial justification (ROI, NPV) for the LivaNova Offshore Delivery Center (ODC/GCC) implementation.',
+    description: 'Detailed analysis of business need, strategic alignment, feasibility, and financial justification (ROI, NPV) for the BRAND NAME Offshore Delivery Center (ODC/GCC) implementation.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Sponsor': 'Sarah Jenkins, Chief Information Officer',
       'Prepared By': 'PMO Advisory Team',
       'Cost Estimate': '$2,450,000 USD',
@@ -21,7 +21,7 @@ export const initiatingTemplates: PMITemplate[] = [
         title: '1. Executive Summary & Strategic Alignment',
         guidance: 'Outline the core business need, strategic fit, proposed ODC solution, and key ROI metrics.',
         type: 'text',
-        content: 'Executive Summary:\nLivaNova requires a highly scalable, secure, and compliant Offshore Delivery Center (ODC) to support its global medical technology software engineering and clinical operations. Establishing a dedicated GCC (Global Capability Center) in Chennai, India, will solve the acute engineering talent shortage, reduce average operational cost per FTE by 42%, and establish a 24/7 support baseline.\n\nStrategic Alignment:\nThis initiative directly supports LivaNova\'s corporate Strategic Pillar #2: "Operational Excellence & Capital Efficiency" and Pillar #4: "Accelerating Digital Health Innovation." By shifting non-core infrastructure support and repetitive testing to the ODC, the onshore core team can focus on premium product R&D.'
+        content: 'Executive Summary:\nBRAND NAME requires a highly scalable, secure, and compliant Offshore Delivery Center (ODC) to support its global medical technology software engineering and clinical operations. Establishing a dedicated GCC (Global Capability Center) in Chennai, India, will solve the acute engineering talent shortage, reduce average operational cost per FTE by 42%, and establish a 24/7 support baseline.\n\nStrategic Alignment:\nThis initiative directly supports BRAND NAME\'s corporate Strategic Pillar #2: "Operational Excellence & Capital Efficiency" and Pillar #4: "Accelerating Digital Health Innovation." By shifting non-core infrastructure support and repetitive testing to the ODC, the onshore core team can focus on premium product R&D.'
       },
       {
         id: 'bc-current-proposed',
@@ -68,9 +68,9 @@ export const initiatingTemplates: PMITemplate[] = [
     code: 'PMI-PC-01',
     title: 'Project Charter',
     phase: 'Initiating',
-    description: 'Formally authorizes the LivaNova ODC project, provides the PM with authority, and outlines high-level milestones, objectives, and capital limits.',
+    description: 'Formally authorizes the BRAND NAME ODC project, provides the PM with authority, and outlines high-level milestones, objectives, and capital limits.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Sponsor': 'Sarah Jenkins, CIO',
       'Lead Project Manager': 'Marcus Vance, PMP',
       'PM Authority Level': 'Full Budget & Resourcing Sign-off',
@@ -125,7 +125,7 @@ export const initiatingTemplates: PMITemplate[] = [
     phase: 'Initiating',
     description: 'Registry documenting stakeholder interest, power/influence classification, requirements, and communication engagement strategies.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Lead Analyst': 'Marcus Vance, PMP',
       'Reviewed Date': '2026-07-08',
       'Total Stakeholders': '18 Identified',
@@ -157,7 +157,7 @@ export const initiatingTemplates: PMITemplate[] = [
     phase: 'Initiating',
     description: 'Active governance log tracking and verifying assumptions made during ODC business case formulation to mitigate downstream baseline variance.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Prepared By': 'Marcus Vance, PMP',
       'Audit Frequency': 'Monthly PMO Board Review',
       'Active Assumptions': '9 Logged',
@@ -173,7 +173,7 @@ export const initiatingTemplates: PMITemplate[] = [
           headers: ['Asmp ID', 'Assumption Description', 'Category', 'Impact (H/M/L)', 'Validation Owner', 'Validation Evidence Required', 'Current Status'],
           rows: [
             ['A-01', 'Managed BOT partner has active physical workspace in Chennai Special Economic Zone (SEZ).', 'Facilities', 'High', 'Ravi Shankar', 'Signed partner workspace lease agreement', 'VALIDATED'],
-            ['A-02', 'LivaNova clinical database licenses can be legally transferred and accessed in Chennai without additional fees.', 'Licensing', 'High', 'Sarah Jenkins', 'Written confirmation from software vendor account exec', 'OPEN'],
+            ['A-02', 'BRAND NAME clinical database licenses can be legally transferred and accessed in Chennai without additional fees.', 'Licensing', 'High', 'Sarah Jenkins', 'Written confirmation from software vendor account exec', 'OPEN'],
             ['A-03', 'Chennai high-speed dedicated lines can sustain <150ms round-trip latency to Dallas US-East-1 AWS.', 'Technical', 'Medium', 'Elena Rostova', 'Network ping telemetry pilot testing reports', 'OPEN'],
             ['A-04', 'Average local recruitment time for Senior Software Engineers in Chennai does not exceed 45 days.', 'Resource', 'High', 'Ravi Shankar', 'Local staffing agency SLA contract terms', 'VALIDATED']
           ]
@@ -193,9 +193,9 @@ export const initiatingTemplates: PMITemplate[] = [
     code: 'PMI-CL-18',
     title: 'Constraints Log',
     phase: 'Initiating',
-    description: 'Documents physical, regulatory, schedule, and budgetary limitations restricting LivaNova ODC project execution options.',
+    description: 'Documents physical, regulatory, schedule, and budgetary limitations restricting BRAND NAME ODC project execution options.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Lead Auditor': 'Marcus Vance, PMP',
       'Classification': 'Corporate Restricted',
       'Version': '1.0'

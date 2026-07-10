@@ -8,7 +8,7 @@ export const closingTemplates: PMITemplate[] = [
     phase: 'Closing',
     description: 'Provides formal confirmation of project completion, captures final performance metrics against baselines, and documents the formal handoff and release of resources.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Sponsor Approver': 'Sarah Jenkins, CIO',
       'Actual Close Date': '2027-03-31',
       'Version': '1.0 (Final)'
@@ -65,9 +65,9 @@ export const closingTemplates: PMITemplate[] = [
     code: 'PMI-LLR-09',
     title: 'Lessons Learned Register',
     phase: 'Closing',
-    description: 'A repository used to record knowledge gained during the LivaNova ODC setup, facilitating continuous organizational improvement and preventing repetitive failures.',
+    description: 'A repository used to record knowledge gained during the BRAND NAME ODC setup, facilitating continuous organizational improvement and preventing repetitive failures.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Domain/Category': 'All Project Phases',
       'Facilitator': 'Marcus Vance, PMP',
       'Last Compiled': '2027-03-25',
@@ -96,10 +96,10 @@ export const closingTemplates: PMITemplate[] = [
     code: 'PMI-SUP-SCD',
     title: 'Executive Steering Committee Deck',
     phase: 'Closing',
-    description: 'The standard project closure slide deck structure and summaries prepared for LivaNova executives and the Board of Directors.',
+    description: 'The standard project closure slide deck structure and summaries prepared for BRAND NAME executives and the Board of Directors.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
-      'Presented To': 'Sarah Jenkins & LivaNova Executive Board',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
+      'Presented To': 'Sarah Jenkins & BRAND NAME Executive Board',
       'Presenter': 'Marcus Vance, PMP',
       'Presentation Date': '2027-03-28',
       'Version': '1.0'
@@ -113,7 +113,7 @@ export const closingTemplates: PMITemplate[] = [
         tableData: {
           headers: ['Slide #', 'Slide Title', 'Visual Display Layout', 'Core Executive Bullet Points / Key Metrics', 'Action Required'],
           rows: [
-            ['Slide 1', 'Strategic Closure Overview', 'LivaNova Branded Navy/Gold Clean Cover', 'ODC Chennai successfully operational on-schedule and under-budget. 45 high-caliber FTEs active.', 'None - Welcome'],
+            ['Slide 1', 'Strategic Closure Overview', 'BRAND NAME Branded Navy/Gold Clean Cover', 'ODC Chennai successfully operational on-schedule and under-budget. 45 high-caliber FTEs active.', 'None - Welcome'],
             ['Slide 2', 'Financial Performance Summary', 'Capital Expenditure S-Curve Chart', 'Final CapEx: $2.41M vs $2.45M baseline budget. $37,500 under. Annualized run-rate savings exceed 40%.', 'Vote to release Tranche 3'],
             ['Slide 3', 'Regulatory & Quality Compliance', 'ISO 13485 Certification Status Badge', '100% HIPAA certs achieved. ISO 13485 auditor Dry Run & Board reviews passed with zero issues.', 'Formally accept compliance files'],
             ['Slide 4', 'Resource Handoff and Release', 'RACI Transition Matrix view', 'Handoff to Chennai Operations Lead Ravi Shankar completed. Releases 5 onshore consultants.', 'Approve resource roll-offs'],
@@ -130,7 +130,7 @@ export const closingTemplates: PMITemplate[] = [
     phase: 'Closing',
     description: 'The official sign-off gate document certifying that the ODC environment, staff, and network configurations are ready for production cutover.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Cutover Target Window': '2027-02-13 00:00 EST',
       'Compliance Approver': 'Laura Bennett, Compliance VP',
       'Version': '1.0'
@@ -161,8 +161,8 @@ export const closingTemplates: PMITemplate[] = [
     phase: 'Closing',
     description: 'The final, legal project handover certificate signed by clinical operations leaders, confirming formal transfer of ODC service operations.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
-      'Service Transferred': 'LivaNova Clinical Software Operations Support',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
+      'Service Transferred': 'BRAND NAME Clinical Software Operations Support',
       'Receiving Sponsor': 'Thomas Wright, Clinical Support VP',
       'Version': '1.0'
     },

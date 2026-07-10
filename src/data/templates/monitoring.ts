@@ -8,7 +8,7 @@ export const monitoringTemplates: PMITemplate[] = [
     phase: 'Monitoring & Controlling',
     description: 'Documents identified risks, probability and impact scores, active owners, and agreed response strategies to manage baseline deviations.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Total Active Risks': '12 Tracked',
       'High Priority Risks': '3 Active',
       'Last Risk Audit': '2026-07-08',
@@ -39,7 +39,7 @@ export const monitoringTemplates: PMITemplate[] = [
     phase: 'Monitoring & Controlling',
     description: 'Detailed execution plan for high-scoring risk items, specifying mitigation triggers, action owners, contingency budgets, and escalation pathways.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Escalation Threshold': 'Score >= 12',
       'Risk Budget Pool': '$200,000 Approved',
       'Version': '1.0'
@@ -68,7 +68,7 @@ export const monitoringTemplates: PMITemplate[] = [
     phase: 'Monitoring & Controlling',
     description: 'Registers formal governance decisions, detailing options analysis, voting outcomes, authorities, and stakeholder impacts.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Board Chairperson': 'Sarah Jenkins, CIO',
       'Approved Decisions': '14 Logged',
       'Version': '1.0'
@@ -97,7 +97,7 @@ export const monitoringTemplates: PMITemplate[] = [
     phase: 'Monitoring & Controlling',
     description: 'Official PMO reference logging and tracking all submitted Change Requests, baseline impacts, and approval matrices.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Active CRs': '4 Logged',
       'Total Budget Impact': '+$85,000 Approved',
       'Version': '1.4'
@@ -127,7 +127,7 @@ export const monitoringTemplates: PMITemplate[] = [
     phase: 'Monitoring & Controlling',
     description: 'Active spreadsheet tracking active project blockers, assigning owners, and logging resolution details.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Total Blockers': '3 Active',
       'Resolved Issues': '18 Archived',
       'Version': '1.1'
@@ -156,7 +156,7 @@ export const monitoringTemplates: PMITemplate[] = [
     phase: 'Monitoring & Controlling',
     description: 'An integrated tracking document that consolidates Risks, Assumptions, Issues, Decisions, and Actions in a single, lightweight registry.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Consolidated Records': '32 Entries',
       'Status': 'Under Active Weekly Sync',
       'Version': '1.0'
@@ -187,7 +187,7 @@ export const monitoringTemplates: PMITemplate[] = [
     phase: 'Monitoring & Controlling',
     description: 'Standard periodic governance update presenting high-level KPI trends, schedule progress, budget variance, and top blockers to the executive board.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Reporting Period': 'July 2026 Status Update',
       'Sponsor': 'Sarah Jenkins, CIO',
       'Report Date': '2026-07-09',
@@ -230,7 +230,7 @@ export const monitoringTemplates: PMITemplate[] = [
         title: '3. Strategic Blockers & Decision Required',
         guidance: 'Detail critical escalations that require immediate Steering Committee or Sponsor intervention to maintain schedule alignment.',
         type: 'text',
-        content: 'Decision Required:\n1. Approved database software account credentials must be provisioned for Chennai subnet blocks by Nov 15. Technical teams require Sponsor authorization to issue security clearance overrides.\n\nSummary:\nThe LivaNova ODC Chennai project is executing on track. Physical infrastructure setup is progressing smoothly, and local recruitment partners are exceeding their target candidate pipelines.'
+        content: 'Decision Required:\n1. Approved database software account credentials must be provisioned for Chennai subnet blocks by Nov 15. Technical teams require Sponsor authorization to issue security clearance overrides.\n\nSummary:\nThe BRAND NAME ODC Chennai project is executing on track. Physical infrastructure setup is progressing smoothly, and local recruitment partners are exceeding their target candidate pipelines.'
       }
     ]
   },
@@ -241,7 +241,7 @@ export const monitoringTemplates: PMITemplate[] = [
     phase: 'Monitoring & Controlling',
     description: 'Consolidated performance dashboard presenting schedule, budget, risk, issue, resource, and benefits health indicators.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'Total Project Cost': '$2,450,000',
       'Active Issues Count': '3 Active',
       'Version': '1.0'
@@ -272,7 +272,7 @@ export const monitoringTemplates: PMITemplate[] = [
     phase: 'Monitoring & Controlling',
     description: 'Visual tracking matrix presenting risk levels, active score trends, top threats, and overall portfolio risk levels.',
     metadata: {
-      'Project Name': 'LivaNova Offshore Delivery Center (ODC/GCC)',
+      'Project Name': 'BRAND NAME Offshore Delivery Center (ODC/GCC)',
       'High Priority Risks': '3 Active',
       'Overall Risk Profile': 'MODERATE',
       'Version': '1.0'
