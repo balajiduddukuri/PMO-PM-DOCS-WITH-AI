@@ -1,0 +1,6 @@
+{
+  "name": "PMI PMO Template Center",
+  "description": "An interactive PMO workspace showcasing high-fidelity PMI-approved project management templates with live HTML preview, customization, and Word DOC export capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

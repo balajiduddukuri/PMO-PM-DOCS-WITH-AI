@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Lora", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Sleek Interface color palette */
+  --color-pmi-navy: #003366;
+  --color-pmi-gold: #FFCC00;
+  --color-pmi-gold-dark: #E6B800;
+  --color-pmi-slate: #4A5568;
+  --color-pmi-warm-gray: #F8FAFC;
+  --color-pmi-charcoal: #1E293B;
+}
+
+/* Custom styling for document viewer */
+.pmi-document-view {
+  font-family: var(--font-serif);
+}
+
+.pmi-ui {
+  font-family: var(--font-sans);
+}
+
